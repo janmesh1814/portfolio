@@ -54,11 +54,15 @@
                         <div class="panel-body collapsed">
                             <div class="panel-body-inner">
                                 <p class="panel-desc">
-                                    Joining India's largest B2B marketplace. Building scalable features that connect millions of buyers and suppliers across the platform.
+                                    Working on India's largest B2B marketplace. Building scalable features that connect millions of buyers and suppliers across the platform.
                                 </p>
                                 <ul class="panel-bullets">
-                                    <li>Manage and support the ApprovalPG PostgreSQL database, which powers approval workflows for external users.</li>
-                                    <li>Monitor database operations, troubleshoot issues, and assist in maintaining database reliability and performance.</li>
+                                    <li>Reclaimed 350 GB of PostgreSQL storage through index cleanup and database optimization, reducing storage overhead.</li>
+                                    <li>Upgraded PostgreSQL from 17.4 to 17.12 across master and standby nodes with no application downtime.</li>
+                                    <li>Implemented and currently support a production Debezium CDC solution using PostgreSQL logical replication to synchronize HRS tagging changes, replacing a 24-hour batch dependency with near-real-time propagation.</li>
+                                    <li>Removed 50+ obsolete production tables after validating dependencies across views, materialized views, foreign keys, triggers, routines and CDC publications.</li>
+                                    <li>Processed 3+ crore production records through controlled batch workflows; investigated query performance, data growth and database load using PostgreSQL logs, statistics and Linux monitoring.</li>
+                                    <li>Configured PostgreSQL client access through pg_hba.conf, including IP whitelisting, and troubleshot database permissions, connectivity, cron jobs and monitoring services.</li>
                                 </ul>
                                 <div class="panel-tags">
                                     <span class="tag">PostgreSQL</span>
